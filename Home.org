@@ -1,0 +1,15 @@
+
+
+Página inicial com índices de conhecimentos externos relacionados a OPEN 2018.
+
+* 1. Eletrônica
+
+    Fabricação de PCBs(Método Acetona)
+
+
+* 2. Computação
+
+
+* 3. Mecânica
+
+
