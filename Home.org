@@ -6,6 +6,7 @@ Página inicial com índices de conhecimentos externos relacionados a OPEN 2018.
 
     [[https://github.com/UnbDroid/Open2018/wiki/Fabricação-PCB's][Fabricação de PCB's (Acetona)]]
 
+[[https://github.com/UnbDroid/Open2018/wiki/BeagleBone-Getting-Started][BeagleBone Getting Started]]
 
 * 2. Computação
 
