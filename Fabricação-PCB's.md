@@ -4,9 +4,9 @@ Abaixo o passo a passo da fabricação de uma PCB utilizando o método de aceton
 ## Passo 1 - Equipamentos
 
 1. Papel Fotográfico
-2. Acetona comum
-3. Acetona mais forte
-4. Removedor de Esmalte
+2. Acetona comum(Referência abaixo)
+3. Acetona mais forte(Referência abaixo)
+4. Removedor de Esmalte(Referência abaixo)
 5. Placa virgem de fenolite
 6. Algodão ou papel higiênico
 7. Impressora a laser
@@ -43,7 +43,7 @@ Abaixo estão as proporções nas soluções químicas que serão colocadas nas 
 12. Mandar o Skiavini tomar no olho do ...
 
 
-FOTOS Referência:
+## FOTOS Referência:
 
 ![Acetona Fraca](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_fraca.jpeg)
 ![Acetona Forte](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_forte.jpeg)
