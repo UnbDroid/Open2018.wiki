@@ -4,12 +4,9 @@ Abaixo o passo a passo da fabricação de uma PCB utilizando o método de aceton
 ## Passo 1 - Equipamentos
 
 1. Papel Fotográfico
-2. Acetona comum[FOTO]
-![Acetona Fraca](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_fraca.jpeg)
-3. Acetona mais forte[FOTO]
-![Acetona Forte](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_forte.jpeg)
+2. Acetona comum
+3. Acetona mais forte
 4. Removedor de Esmalte
-![Removedor de Esmate](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/re_esm.jpeg)
 5. Placa virgem de fenolite
 6. Algodão ou papel higiênico
 7. Impressora a laser
@@ -42,13 +39,14 @@ Abaixo estão as proporções nas soluções químicas que serão colocadas nas 
 8. Tirar do pote de água e com delicadeza tirar o papel da placa por uma das pontas do papel.
 9. Se sobrar um excesso de papel na placa, colocar de volta na água e com o dedo(**NÃO A UNHA**) remover o resto do papel gentilmente.
 10. Colocar no ácido corrosivo até todo o cobre sair(A CRONOMETRAR).
-
-
-
-
-[[https://github.com/UnbDroid/Open2018/tree/master/ArquivosWiki/ace_forte.jpeg|alt=1]]
-[[https://github.com/UnbDroid/Open2018/tree/master/ArquivosWiki/ace_fraca.jpeg|alt=2]]
-[[https://github.com/UnbDroid/Open2018/tree/master/ArquivosWiki/re_esm.jpeg|alt=3]]
 11. Utilizar a 3 solução pra remover a tinta das trilhas do cobre.
 12. Mandar o Skiavini tomar no olho do ...
+
+
+FOTOS Referência:
+
+![Acetona Fraca](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_fraca.jpeg)
+![Acetona Forte](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_forte.jpeg)
+![Removedor de Esmate](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/re_esm.jpeg)
+
  
