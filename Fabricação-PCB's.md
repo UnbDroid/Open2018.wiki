@@ -45,8 +45,11 @@ Abaixo estão as proporções nas soluções químicas que serão colocadas nas 
 
 ## FOTOS Referência:
 
+Acetona Fraca
 ![Acetona Fraca](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_fraca.jpeg)
+Acetona Forte
 ![Acetona Forte](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_forte.jpeg)
+Removedor de Esmate
 ![Removedor de Esmate](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/re_esm.jpeg)
 
  
