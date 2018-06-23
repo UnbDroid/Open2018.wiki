@@ -5,11 +5,11 @@ Abaixo o passo a passo da fabricação de uma PCB utilizando o método de aceton
 
 1. Papel Fotográfico
 2. Acetona comum[FOTO]
-![Acetona Fraca](https://github.com/UnbDroid/Open2018/tree/master/ArquivosWiki/ace_fraca.jpeg)
+![Acetona Fraca](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_fraca.jpeg)
 3. Acetona mais forte[FOTO]
-![Acetona Forte](https://github.com/UnbDroid/Open2018/tree/master/ArquivosWiki/ace_forte.jpeg)
+![Acetona Forte](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/ace_forte.jpeg)
 4. Removedor de Esmalte
-![Removedor de Esmate](https://github.com/UnbDroid/Open2018/tree/master/ArquivosWiki/re_esm.jpeg)
+![Removedor de Esmate](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/re_esm.jpeg)
 5. Placa virgem de fenolite
 6. Algodão ou papel higiênico
 7. Impressora a laser
