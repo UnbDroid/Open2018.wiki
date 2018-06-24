@@ -39,6 +39,7 @@ Abaixo estão as proporções nas soluções químicas que serão colocadas nas 
 **Dica 1:Pressione bastante as bordas da placa, é aonde é mais difícil a tinta grudar no papel.**
 
 **Dica 2:Coloque a solução 2 pra caralho.**
+
 7. Quando secar, colocar num pote de água por **3 minutos** até o papel ficar totalmente transparente.
 
 **Dica 3:Pressione as bordas da placa um pouco enquanto estiver na água. Bem de leve.**
