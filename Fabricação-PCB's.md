@@ -31,12 +31,16 @@ Abaixo estão as proporções nas soluções químicas que serão colocadas nas 
 ## Passo 4 - Procedimento
 1. Imprimir na face **brilhante** do papel fotográfico o circuito desejado.
 2. Cortar a figura do circuito impressa para ficar com 50 milímetros em um dos lados a mais do que a borda limite.
-3. Colar com fita adesiva esse lado maior na placa.[FOTO]
+3. Colar com fita adesiva esse lado maior na placa.
 4. Aplicar a solução 2 onde o circuito deve ficar na fenolite.
-5. Abaixar o papel na fenolite até ficar totalmente transparente.[FOTO]
+5. Abaixar o papel na fenolite até ficar totalmente transparente.
 6. Pressionar com algum objeto (dedo, fita isolante, rolo de pintura, criatividade é o que não falta) por 2 minutos até secar a solução e o papel voltar a ficar branco.
-7. Quando secar, colocar num pote de água por 2 minutos até o papel ficar totalmente transparente.
+**Dica 1:Pressione bastante as bordas da placa, é aonde é mais difícil a tinta grudar no papel.**
+**Dica 2:Coloque a solução 2 pra caralho.**
+7. Quando secar, colocar num pote de água por **3 minutos** até o papel ficar totalmente transparente.
+**Dica 3:Pressione bastante as bordas da placa um pouco enquanto estiver na água. Bem de leve.**
 8. Tirar do pote de água e com delicadeza tirar o papel da placa por uma das pontas do papel.
+**Dica 4:Pode começar a tirar o papel esfregando o dedo devagar e com cuidado pelo meio, se perceber que uma das pontas nao grudou direito.**
 9. Se sobrar um excesso de papel na placa, colocar de volta na água e com o dedo(**NÃO A UNHA**) remover o resto do papel gentilmente.
 10. Colocar no ácido corrosivo até todo o cobre sair(A CRONOMETRAR).
 11. Utilizar a 3 solução pra remover a tinta das trilhas do cobre.
