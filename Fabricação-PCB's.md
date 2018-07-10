@@ -36,7 +36,7 @@ Abaixo estão as proporções nas soluções químicas que serão colocadas nas 
 4. Aplicar a solução 2 onde o circuito deve ficar na fenolite.
 5. Abaixar o papel na fenolite até ficar totalmente transparente.
 
-**Dica: Aplicar a solução 2 por cima do papel fenolite após p mesmo ser abaixado.**
+**Dica: Aplicar a solução 2 por cima do papel fenolite após o mesmo ser abaixado.**
 
 6. Pressionar com algum objeto (dedo, fita isolante, rolo de pintura, criatividade é o que não falta) por 2 minutos até secar a solução e o papel voltar a ficar branco.
 
