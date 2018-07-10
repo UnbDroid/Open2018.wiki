@@ -35,13 +35,16 @@ Abaixo estão as proporções nas soluções químicas que serão colocadas nas 
 3. Colar com fita adesiva esse lado maior na placa.
 4. Aplicar a solução 2 onde o circuito deve ficar na fenolite.
 5. Abaixar o papel na fenolite até ficar totalmente transparente.
+
+**Dica: Aplicar a solução 2 por cima do papel fenolite após p mesmo ser abaixado.**
+
 6. Pressionar com algum objeto (dedo, fita isolante, rolo de pintura, criatividade é o que não falta) por 2 minutos até secar a solução e o papel voltar a ficar branco.
 
 **Dica 1:Pressione bastante as bordas da placa, é aonde é mais difícil a tinta grudar no papel.**
 
 **Dica 2:Coloque a solução 2 pra caralho.**
 
-7. Quando secar, colocar num pote de água por **3 minutos** até o papel ficar totalmente transparente.
+7. Quando secar, colocar num pote de água por **5 minutos** até o papel ficar totalmente transparente.
 
 **Dica 3:Pressione as bordas da placa um pouco enquanto estiver na água. Bem de leve.**
 
