@@ -20,7 +20,7 @@ Abaixo o passo a passo da fabricação de uma PCB utilizando o método de aceton
 Abaixo estão as proporções nas soluções químicas que serão colocadas nas seringas(para maior precisão de aplicação). Os números abaixo são adimensionais, são **PROPORÇÕES**.
 
 1. Solução de limpeza da placa: 1 álcool/1 acetona (mais fraca).
-2. Solução pra passagem da tinta do papel fotográfico pra placa: 3 álcool/5 Removedor de Esmalte.
+2. Solução pra passagem da tinta do papel fotográfico pra placa: 3 álcool/7 Removedor de Esmalte.
 3. Solução pra limpeza da placa após o ácido remover o cobre: 1 Acetona mais forte.
 4. Num pote **LIMPO**, encha ele um pouco de água suficiente pra placa ficar totalmente submersa.
 
