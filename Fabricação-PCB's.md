@@ -42,7 +42,7 @@ Abaixo estão as proporções nas soluções químicas que serão colocadas nas 
 
 **Dica 1:Pressione bastante as bordas da placa, é aonde é mais difícil a tinta grudar no papel.**
 
-**Dica 2:Coloque a solução 2 pra caralho.**
+**Dica 2:Coloque bastante solução 2 .**
 
 7. Quando secar, colocar num pote de água por **5 minutos** até o papel ficar totalmente transparente.
 
@@ -55,7 +55,6 @@ Abaixo estão as proporções nas soluções químicas que serão colocadas nas 
 9. Se sobrar um excesso de papel na placa, colocar de volta na água e com o dedo(**NÃO A UNHA**) remover o resto do papel gentilmente.
 10. Colocar no ácido corrosivo até todo o cobre sair(A CRONOMETRAR).
 11. Utilizar a 3 solução pra remover a tinta das trilhas do cobre.
-12. Mandar o Skiavini tomar no olho do ...
 
 
 ## FOTOS Referência:
