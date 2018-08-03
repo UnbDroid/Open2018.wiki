@@ -12,5 +12,4 @@ Página inicial com índices de conhecimentos externos relacionados a OPEN 2018.
 
 
 * 3. Mecânica
-
-
+[[https://github.com/UnbDroid/Open2018/wiki/Impress%C3%A3o-3D][Impressão 3D]]
