@@ -1,5 +1,25 @@
 **Configurações para impressão no Software Simplify3D**
 
+* Para adicionar o modelo a ser impresso:
+
+_Import_
+
+* Para mover a peça 
+
+_Translate Models (W)_
+
+* Para mudar a orientação nos eixos x,y e z:
+
+Clique duplo na peça para aparecer a caixa de configurações
+
+Para centralizar a peça novamente e deixá-la no nível da mesa, basta clicar em _Center and Arrange_
+
+* Para configurar a impressão
+
+_Edit process settings_
+
+Prints para ajudar na configuração:
+
 Extruder
 ![Extruder](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/Extruder.jpeg)
 
@@ -38,3 +58,9 @@ Other
 
 Advanced
 ![Advanced](https://github.com/UnbDroid/Open2018/blob/master/ArquivosWiki/Advanced.jpeg)
+
+* Para imprimir
+
+_Prepare to Print_
+
+Selecionar opção Cartão SD ou USB
