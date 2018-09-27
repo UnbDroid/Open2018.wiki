@@ -12,7 +12,7 @@ Página inicial com índices de conhecimentos externos relacionados a OPEN 2018.
 
 * 2. Programação
 
-[Basico do Beaglebone](https://github.com/UnbDroid/Open2018/wiki/Beagle-Bone-Blue-Basic-Tutorial)
+[[https://github.com/UnbDroid/Open2018/wiki/Beagle-Bone-Blue-Basic-Tutorial][Basico do Beaglebone]]
 
 
 * 3. Mecânica
