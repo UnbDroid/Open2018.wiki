@@ -10,11 +10,12 @@ cd/librobotcontrol/examples/src
 
 make
 
-Encoder: Utilizado com PRU. Não precisa interromper a leitura dos encoder.
+- Encoder: Utilizado com PRU. Não precisa interromper a leitura dos encoder.
 
-rc_test_motor.c: BRAKE nao bem implementada.
+- rc_test_motor.c: BRAKE nao bem implementada.
 
-/boot/uEnv.txt -> diz como será a inicialização do kernel do beaglebone.
+- /boot/uEnv.txt -> diz como será a inicialização do kernel do beaglebone.
+
 
 - config-pin P9_30
 - config-pin Tipo_NumeroPino
